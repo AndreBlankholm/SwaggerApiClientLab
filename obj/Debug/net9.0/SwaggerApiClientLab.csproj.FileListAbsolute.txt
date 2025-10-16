@@ -1,0 +1,15 @@
+C:\Users\ablan\Documents\Repos\SwaggerApiClientLab\bin\Debug\net9.0\SwaggerApiClientLab.exe
+C:\Users\ablan\Documents\Repos\SwaggerApiClientLab\bin\Debug\net9.0\SwaggerApiClientLab.deps.json
+C:\Users\ablan\Documents\Repos\SwaggerApiClientLab\bin\Debug\net9.0\SwaggerApiClientLab.runtimeconfig.json
+C:\Users\ablan\Documents\Repos\SwaggerApiClientLab\bin\Debug\net9.0\SwaggerApiClientLab.dll
+C:\Users\ablan\Documents\Repos\SwaggerApiClientLab\bin\Debug\net9.0\SwaggerApiClientLab.pdb
+C:\Users\ablan\Documents\Repos\SwaggerApiClientLab\obj\Debug\net9.0\SwaggerApiClientLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ablan\Documents\Repos\SwaggerApiClientLab\obj\Debug\net9.0\SwaggerApiClientLab.AssemblyInfoInputs.cache
+C:\Users\ablan\Documents\Repos\SwaggerApiClientLab\obj\Debug\net9.0\SwaggerApiClientLab.AssemblyInfo.cs
+C:\Users\ablan\Documents\Repos\SwaggerApiClientLab\obj\Debug\net9.0\SwaggerApiClientLab.csproj.CoreCompileInputs.cache
+C:\Users\ablan\Documents\Repos\SwaggerApiClientLab\obj\Debug\net9.0\SwaggerApiClientLab.sourcelink.json
+C:\Users\ablan\Documents\Repos\SwaggerApiClientLab\obj\Debug\net9.0\SwaggerApiClientLab.dll
+C:\Users\ablan\Documents\Repos\SwaggerApiClientLab\obj\Debug\net9.0\refint\SwaggerApiClientLab.dll
+C:\Users\ablan\Documents\Repos\SwaggerApiClientLab\obj\Debug\net9.0\SwaggerApiClientLab.pdb
+C:\Users\ablan\Documents\Repos\SwaggerApiClientLab\obj\Debug\net9.0\SwaggerApiClientLab.genruntimeconfig.cache
+C:\Users\ablan\Documents\Repos\SwaggerApiClientLab\obj\Debug\net9.0\ref\SwaggerApiClientLab.dll

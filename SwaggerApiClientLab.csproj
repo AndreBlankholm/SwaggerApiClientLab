@@ -7,4 +7,13 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="NSwag.ApiDescription.Client" Version="14.6.1">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Nswag.CodeGeneration.CSharp" Version="14.6.1" />
+    <PackageReference Include="Nswag.Core" Version="14.6.1" />
+  </ItemGroup>
+
 </Project>
